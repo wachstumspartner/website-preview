@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wachstumspartner Website Preview</title>
+  <style>
+    :root {
+      --bg: #0b1021;
+      --card: #141b2d;
+      --text: #f3f4f6;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0ea5e9;
+      --border: #232d45;
+      --error: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      width: 100%;
+      max-width: 520px;
+    }
+    .brand {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .brand h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 15px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    input[type="password"] {
+      width: 100%;
+      padding: 14px 16px;
+      background: #0d1324;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 16px;
+      margin-bottom: 16px;
+      outline: none;
+    }
+    input[type="password"]:focus {
+      border-color: var(--accent);
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background: var(--accent);
+      color: #07111f;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    button:hover { background: var(--accent-dark); }
+    .error {
+      color: var(--error);
+      font-size: 14px;
+      margin-top: 12px;
+      display: none;
+    }
+    .site-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .site-list li {
+      margin-bottom: 12px;
+    }
+    .site-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      background: #0d1324;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .site-list a:hover {
+      border-color: var(--accent);
+      background: #11182b;
+    }
+    .site-list span {
+      color: var(--accent);
+      font-size: 14px;
+    }
+    .logout {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand">
+      <h1>Wachstumspartner</h1>
+      <p>Website Previews — kundeninterner Bereich</p>
+    </div>
+
+    <div id="login-card" class="card">
+      <label for="pw">Passwort</label>
+      <input type="password" id="pw" placeholder="Passwort eingeben" autocomplete="off" />
+      <button id="btn">Anmelden</button>
+      <div id="error" class="error">Falsches Passwort.</div>
+    </div>
+
+    <div id="preview-card" class="card hidden">
+      <ul class="site-list" id="sites">Lädt...</ul>
+      <span class="logout" id="logout">Abmelden</span>
+    </div>
+  </div>
+
+  <script>
+    const passwordHash = '19592f7d78c9ddf59d8fdfef0ab918ab4d47a47725c082f169255f6ee1a22c84';
+
+    async function sha256(text) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function showPreviews() {
+      document.getElementById('login-card').classList.add('hidden');
+      document.getElementById('preview-card').classList.remove('hidden');
+      loadSites();
+    }
+
+    async function loadSites() {
+      try {
+        const res = await fetch('sites.json', { cache: 'no-store' });
+        const data = await res.json();
+        const ul = document.getElementById('sites');
+        if (!data.sites || !data.sites.length) {
+          ul.innerHTML = '<li style="color:var(--muted)">Keine Previews vorhanden.</li>';
+          return;
+        }
+        ul.innerHTML = data.sites.map(s => `
+          <li><a href="${s.path}/">
+            ${s.name}
+            <span>Öffnen →</span>
+          </a></li>
+        `).join('');
+      } catch (e) {
+        document.getElementById('sites').innerHTML = '<li style="color:var(--error)">Fehler beim Laden der Previews.</li>';
+      }
+    }
+
+    async function checkLogin() {
+      const pw = document.getElementById('pw').value;
+      const hash = await sha256(pw);
+      if (hash === passwordHash) {
+        sessionStorage.setItem('previewAuth', '1');
+        showPreviews();
+      } else {
+        document.getElementById('error').style.display = 'block';
+        document.getElementById('pw').value = '';
+      }
+    }
+
+    document.getElementById('btn').addEventListener('click', checkLogin);
+    document.getElementById('pw').addEventListener('keypress', e => { if (e.key === 'Enter') checkLogin(); });
+    document.getElementById('logout').addEventListener('click', () => {
+      sessionStorage.removeItem('previewAuth');
+      location.reload();
+    });
+
+    if (sessionStorage.getItem('previewAuth') === '1') {
+      showPreviews();
+    }
+  </script>
+</body>
+</html>

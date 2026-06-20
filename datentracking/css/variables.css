@@ -1,0 +1,74 @@
+/* === DATENTRACKING.DE — DESIGN TOKENS (Dark Premium / Wachstumspartner) === */
+
+:root {
+  /* Hintergründe — tiefes Navy/Schwarz */
+  --color-bg-base: #060A14;
+  --color-bg-subtle: #080D1A;
+  --color-bg-surface: #0E1626;
+  --color-bg-elevated: #16213A;
+  --color-bg-card: #111B2E;
+
+  /* Primär-Akzent — Türkis / Cyan (Wachstumspartner) */
+  --color-cyan-primary: #2DD4BF;
+  --color-cyan-light: #5EEAD4;
+  --color-cyan-deep: #14B8A6;
+  --color-cyan-dim: rgba(45, 212, 191, 0.12);
+
+  /* Sekundär-Akzent — Navy Blue */
+  --color-blue-primary: #3B6FE8;
+  --color-blue-light: #6B9FFF;
+  --color-blue-deep: #1E40AF;
+  --color-blue-dim: rgba(59, 111, 232, 0.12);
+
+  /* CTA — warmes Amber / Orange */
+  --color-amber: #F9A825;
+  --color-amber-light: #FBBF4C;
+  --color-orange: #F97316;
+  --color-amber-dim: rgba(249, 168, 37, 0.12);
+
+  /* Typografie */
+  --color-text-primary: #EAF1FF;
+  --color-text-secondary: #9AAAC4;
+  --color-text-muted: #5A6B88;
+
+  /* Borders */
+  --color-border-subtle: #1B2740;
+  --color-border-medium: #25344F;
+  --color-border-accent: rgba(45, 212, 191, 0.4);
+
+  /* Semantic */
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #F87171;
+
+  /* Typography Scale */
+  --text-hero: clamp(38px, 5.2vw, 64px);
+  --text-h1: clamp(32px, 4.5vw, 56px);
+  --text-h2: clamp(26px, 3.2vw, 42px);
+  --text-h3: clamp(18px, 2vw, 24px);
+  --text-body-lg: 18px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-label: 12px;
+
+  /* Spacing */
+  --section-padding-y: clamp(72px, 9vw, 130px);
+  --max-width-content: 1180px;
+  --max-width-narrow: 760px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Gradients */
+  --gradient-accent: linear-gradient(100deg, var(--color-blue-light) 0%, var(--color-cyan-primary) 100%);
+  --gradient-cta: linear-gradient(135deg, var(--color-amber-light) 0%, var(--color-orange) 100%);
+}

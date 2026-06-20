@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>datentracking.de — Business-Tracking für Agenturen & Dienstleister</title>
+  <meta name="description" content="Serverseitiges Tracking, CRM-Sync, Offline Conversions und vollständige Sales-KPIs — vereint in deiner eigenen Datenbank. Triff Entscheidungen auf echten Zahlen.">
+
+  <!-- Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/mockups.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body class="bg-grid">
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#0E1626"/>
+          <path d="M12 28V12L20 20L28 12V28" stroke="url(#logo-gradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="20" r="3" fill="#2DD4BF"/>
+          <defs>
+            <linearGradient id="logo-gradient" x1="12" y1="12" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#3B6FE8"/>
+              <stop offset="1" stop-color="#2DD4BF"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        datentracking.de
+      </a>
+
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#vergleich">Vergleich</a>
+        <a href="#faq">FAQ</a>
+        <a href="#demo">Demo</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="#demo" class="btn btn-primary">Demo buchen</a>
+        <button class="nav-mobile-toggle" aria-label="Menü öffnen">
+          <i data-lucide="menu" style="width:24px;height:24px;"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero (Two-Column) ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-glow"></div>
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left -->
+        <div class="hero-text">
+          <div class="eyebrow reveal">
+            <span class="eyebrow-dot"></span>
+            Server-Side · CRM-Sync · Attribution · Sales-KPIs
+          </div>
+
+          <h1 class="reveal">
+            Endlich dein <span class="text-gradient">komplettes Business</span> im Griff.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Serverseitiges Tracking, CRM-Daten, Offline-Conversions und Sales-KPIs —
+            vereint in deiner eigenen Datenbank. Triff Entscheidungen auf echten Zahlen,
+            nicht auf geratenen Browser-Signalen.
+          </p>
+
+          <ul class="hero-bullets reveal">
+            <li>
+              <span class="check-icon"><i data-lucide="check"></i></span>
+              20–40&nbsp;% mehr Conversion-Daten — Server-Side, an Adblockern vorbei
+            </li>
+            <li>
+              <span class="check-icon"><i data-lucide="check"></i></span>
+              Sales-KPIs zeigen, welche Leads wirklich Umsatz &amp; ROAS bringen
+            </li>
+            <li>
+              <span class="check-icon"><i data-lucide="check"></i></span>
+              Schluss mit dem Flickenteppich aus Excel, Calendly &amp; Co.
+            </li>
+          </ul>
+
+          <div class="hero-ctas reveal">
+            <a href="#demo" class="btn btn-primary btn-large">
+              Kostenlose Demo buchen
+              <i data-lucide="arrow-right" style="width:20px;height:20px;"></i>
+            </a>
+            <a href="#features" class="btn btn-secondary btn-large">Features ansehen</a>
+          </div>
+
+          <p class="hero-microtrust reveal">
+            DSGVO-konform · Eigene Supabase-Datenbank · Setup in &lt; 1&nbsp;Tag
+          </p>
+        </div>
+
+        <!-- Right: Dashboard im Device-Rahmen -->
+        <div class="hero-visual reveal">
+          <span class="glow-accent"></span>
+          <div class="mockup device-float">
+            <div class="mockup-bar">
+              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+              <span class="url">app.datentracking.de/dashboard</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mk-kpis">
+                <div class="mk-kpi">
+                  <div class="label">ROAS</div>
+                  <div class="value">4,8×</div>
+                  <div class="trend">▲ 32&nbsp;%</div>
+                </div>
+                <div class="mk-kpi">
+                  <div class="label">Show-Rate</div>
+                  <div class="value">71&nbsp;%</div>
+                  <div class="trend">▲ 9&nbsp;%</div>
+                </div>
+                <div class="mk-kpi">
+                  <div class="label">CLV</div>
+                  <div class="value">€4.120</div>
+                  <div class="trend">▲ 14&nbsp;%</div>
+                </div>
+              </div>
+              <div class="mk-panel">
+                <div class="mk-panel-title">
+                  Umsatz nach Kampagne
+                  <span class="pill">Live</span>
+                </div>
+                <div class="mk-chart">
+                  <div class="mk-bar" style="height:48%;"></div>
+                  <div class="mk-bar alt" style="height:66%;"></div>
+                  <div class="mk-bar" style="height:54%;"></div>
+                  <div class="mk-bar alt" style="height:82%;"></div>
+                  <div class="mk-bar" style="height:70%;"></div>
+                  <div class="mk-bar alt" style="height:100%;"></div>
+                  <div class="mk-bar" style="height:88%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Integrations Trust-Bar ===== -->
+  <section class="integrations-section">
+    <div class="container">
+      <p class="integrations-headline">Verbindet sich mit deinem Stack — über vorgefertigte Integrationen</p>
+      <div class="integrations-grid stagger-children">
+        <span class="integration-chip"><span class="dot"></span>Meta CAPI</span>
+        <span class="integration-chip"><span class="dot"></span>Google Ads</span>
+        <span class="integration-chip"><span class="dot"></span>TikTok</span>
+        <span class="integration-chip"><span class="dot"></span>ActiveCampaign</span>
+        <span class="integration-chip"><span class="dot"></span>Close CRM</span>
+        <span class="integration-chip"><span class="dot"></span>Calendly</span>
+        <span class="integration-chip"><span class="dot"></span>Supabase</span>
+        <span class="integration-chip"><span class="dot"></span>n8n</span>
+        <span class="integration-chip"><span class="dot"></span>Stripe</span>
+        <span class="integration-chip"><span class="dot"></span>Digistore24</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Problem (kompakt) ===== -->
+  <section class="problem-section" id="problem">
+    <div class="container">
+      <div class="problem-head reveal">
+        <div class="section-label centered">Das Problem</div>
+        <h2>Deine Zahlen liegen verstreut — und niemand schaut täglich rein.</h2>
+        <p>
+          Tracking, Tools und CRMs verteilen sich über Excel, Calendly, easyBill und ein halbes
+          Dutzend weiterer Systeme. Keiner pflegt sie täglich, die Hälfte ist unvollständig oder
+          fehlerhaft — und Adblocker verschlucken zusätzlich 20–40&nbsp;% deiner Conversions.
+        </p>
+      </div>
+
+      <div class="problem-cards stagger-children">
+        <div class="card card-danger">
+          <div class="icon-box"><i data-lucide="layout-grid"></i></div>
+          <h3>Alles verstreut</h3>
+          <p>Tools, Tracking und CRMs liegen über Excel, Calendly, easyBill &amp; Co. verteilt. Niemand schaut täglich rein, die Daten sind unvollständig oder fehlerhaft.</p>
+        </div>
+        <div class="card card-danger">
+          <div class="icon-box"><i data-lucide="eye-off"></i></div>
+          <h3>Daten gehen verloren</h3>
+          <p>Adblocker und iOS verschlucken 20–40&nbsp;% deiner Conversions — und du merkst es nicht.</p>
+        </div>
+        <div class="card card-danger">
+          <div class="icon-box"><i data-lucide="git-branch"></i></div>
+          <h3>Attribution ist geraten</h3>
+          <p>Du siehst, welche Ad geklickt wurde. Du weißt nie, welche Ad wirklich verkauft hat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features — Sticky Scroll ===== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="features-intro reveal">
+        <div class="section-label centered">Die Plattform</div>
+        <h2>Ein System — von der ersten Impression<br>bis zum unterschriebenen Vertrag.</h2>
+        <p>Kein Flickenteppich aus sechs Tools, sondern ein System, das ineinandergreift.<br>Kein Bauchgefühl, keine Blackbox: Entscheidungen basierend auf Zahlen, Daten &amp; Fakten.</p>
+      </div>
+
+      <div class="features-sticky">
+
+        <!-- Left: Text blocks -->
+        <div class="features-text">
+
+          <!-- Feature 1 — Server-Side Tracking -->
+          <div class="feature-block active" data-feature="1">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">events · server-side</span></div>
+                <div class="mockup-body">
+                  <div class="mk-events">
+                    <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">PageView</span><span class="ev-meta">/funnel/vsl</span><span class="ev-status">200</span></div>
+                    <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">Lead</span><span class="ev-meta">capi · meta</span><span class="ev-status">200</span></div>
+                    <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">Schedule</span><span class="ev-meta">calendly</span><span class="ev-status">200</span></div>
+                  </div>
+                  <div class="mk-chips">
+                    <span class="mk-chip">dt_aid</span><span class="mk-chip">fbclid</span><span class="mk-chip">gclid</span><span class="mk-chip">utm_source</span><span class="mk-chip">cookieless</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">01</span> Server-Side Tracking</div>
+            <h3>Erfasse jedes Event — an Adblockern vorbei.</h3>
+            <p>Cookieloses Tracking direkt über den Server. Kein JavaScript-Blocking, funktioniert auch unter iOS 17.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> 20–40&nbsp;% mehr Daten als klassische Browser-Pixel</li>
+              <li><i data-lucide="check"></i> Saubere Signale an Meta CAPI &amp; Google Conversions API</li>
+              <li><i data-lucide="check"></i> Adblocker, Cookie-Banner und iOS laufen ins Leere</li>
+            </ul>
+          </div>
+
+          <!-- Feature 2 — Marketing-KPIs pro Funnel & Kanal -->
+          <div class="feature-block" data-feature="2">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">marketing · kpis</span></div>
+                <div class="mockup-body">
+                  <div class="mk-kpis">
+                    <div class="mk-kpi"><div class="label">ROAS</div><div class="value">4,8×</div><div class="trend">▲ 12&nbsp;%</div></div>
+                    <div class="mk-kpi"><div class="label">CPL</div><div class="value">€18</div><div class="trend">−23&nbsp;%</div></div>
+                    <div class="mk-kpi"><div class="label">CPA</div><div class="value">€312</div><div class="trend">−8&nbsp;%</div></div>
+                  </div>
+                  <div class="mk-panel">
+                    <div class="mk-panel-title">Umsatz nach Kanal <span class="pill">tagesaktuell</span></div>
+                    <div class="mk-chart">
+                      <div class="mk-bar" style="height:54%;"></div>
+                      <div class="mk-bar alt" style="height:82%;"></div>
+                      <div class="mk-bar" style="height:64%;"></div>
+                      <div class="mk-bar alt" style="height:96%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">02</span> Marketing-KPIs</div>
+            <h3>ROAS, CPL &amp; CPA — pro Funnel und pro Kanal.</h3>
+            <p>Jede Kampagne, jeder Funnel, jeder Kanal mit den Zahlen, die zählen — ohne manuelles Zusammenkopieren aus fünf Tools.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> ROAS, CPL und CPA je Funnel &amp; Kanal</li>
+              <li><i data-lucide="check"></i> Alles auf einen Blick, KPIs tagesaktuell</li>
+              <li><i data-lucide="check"></i> Meta, Google &amp; TikTok in einer Ansicht</li>
+            </ul>
+          </div>
+
+          <!-- Feature 3 — 3-Way-Sync -->
+          <div class="feature-block" data-feature="3">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">crm · 3-way-sync</span></div>
+                <div class="mockup-body">
+                  <div class="mk-chat">
+                    <div class="mk-bubble in">Close CRM → Datenbank: Deal-Stage „Angebot"</div>
+                    <div class="mk-bubble out">Datenbank → ActiveCampaign: Tag „qualifiziert"</div>
+                  </div>
+                  <div class="mk-crm-card">
+                    <div class="mk-avatar">MK</div>
+                    <div class="meta"><div class="name">Markus K.</div><div class="sub">Close CRM ⇄ ActiveCampaign ⇄ Datenbank</div></div>
+                    <div class="tag-val">nativ, ohne API</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">03</span> 3-Way-Sync</div>
+            <h3>CRMs und Datenbank — nativ synchron, ohne API.</h3>
+            <p>Close CRM, ActiveCampaign und Calendly fließen automatisch in deine zentrale Datenbank und wieder zurück. Nativer 3-Way-Sync, kein API-Gefrickel.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> Nativer Sync ohne eigene API-Entwicklung</li>
+              <li><i data-lucide="check"></i> Jeder Lead mit vollem Kontext — Quelle bis Deal-Stage</li>
+              <li><i data-lucide="check"></i> Eine eigene Supabase-Datenbank statt Datensilos</li>
+            </ul>
+          </div>
+
+          <!-- Feature 4 — Sales-Pipeline -->
+          <div class="feature-block" data-feature="4">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">sales · pipeline</span></div>
+                <div class="mockup-body">
+                  <div class="mk-flow">
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="user-plus"></i></span><div class="ftxt"><div class="ft">OPT-INS</div><div class="fs">Funnel VSL</div></div><span class="fval">1.240</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="users"></i></span><div class="ftxt"><div class="ft">LEADS</div><div class="fs">Erreicht</div></div><span class="fval">612</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="phone"></i></span><div class="ftxt"><div class="ft">SETTING CALL</div><div class="fs">Setter</div></div><span class="fval">318</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">QUALIFIZIERT</div><div class="fs">Bereit für Closer</div></div><span class="fval">196</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="phone-call"></i></span><div class="ftxt"><div class="ft">CLOSING CALL</div><div class="fs">Closer</div></div><span class="fval">142</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="trophy"></i></span><div class="ftxt"><div class="ft">ABSCHLUSS</div><div class="fs">Deal gewonnen</div></div><span class="fval">58</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">04</span> Sales-Pipeline</div>
+            <h3>Deine komplette Pipeline — pro Funnel.</h3>
+            <p>Von Erreicht über Qualifiziert bis Setting- und Closing-Call. Sieh genau, wo Leads in jedem Funnel hängenbleiben.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> Erreicht, Qualifiziert, Setting &amp; Closing je Funnel</li>
+              <li><i data-lucide="check"></i> Show-Rates und Übergaben lückenlos sichtbar</li>
+              <li><i data-lucide="check"></i> Engpässe pro Funnel sofort erkennen</li>
+            </ul>
+          </div>
+
+          <!-- Feature 5 — Attribution -->
+          <div class="feature-block" data-feature="5">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">attribution · flow</span></div>
+                <div class="mockup-body">
+                  <div class="mk-flow">
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="megaphone"></i></span><div class="ftxt"><div class="ft">Meta Ad — „Skalierung Q2"</div><div class="fs">First-Touch</div></div><span class="fval">Klick</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="calendar-check"></i></span><div class="ftxt"><div class="ft">Call gebucht</div><div class="fs">Calendly</div></div><span class="fval">Lead</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">Vertrag unterschrieben</div><div class="fs">Last-Touch</div></div><span class="fval">€6.000</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">05</span> Attribution</div>
+            <h3>Welche Ad hat wirklich verkauft?</h3>
+            <p>Lückenlose Attribution von der ersten Impression bis zum unterschriebenen Vertrag. First-, Last- oder Multi-Touch — du entscheidest.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> Ad → Call → Sale in einer durchgängigen Kette</li>
+              <li><i data-lucide="check"></i> ROAS pro Funnel, Kampagne und Anzeige</li>
+              <li><i data-lucide="check"></i> Attribution bis in den Vertrieb — nicht nur für Ads</li>
+            </ul>
+          </div>
+
+          <!-- Feature 6 — AI Call Reviews -->
+          <div class="feature-block" data-feature="6">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">ai · call reviews</span></div>
+                <div class="mockup-body">
+                  <div class="mk-calls">
+                    <div class="mk-call"><div class="ico"><i data-lucide="phone-call"></i></div><div class="info"><div class="t">Closing Call</div><div class="s">Closer: Tom · 32 min</div></div><span class="mk-outcome win">8,4 / 10</span></div>
+                    <div class="mk-call"><div class="ico"><i data-lucide="phone"></i></div><div class="info"><div class="t">Setting Call</div><div class="s">Setter: Lena · 14 min</div></div><span class="mk-outcome show">7,1 / 10</span></div>
+                  </div>
+                  <div class="mk-score-row"><i data-lucide="sparkles" style="width:16px;height:16px;color:var(--color-cyan-primary)"></i> KI bewertet <strong>Einwandbehandlung &amp; Abschluss</strong> automatisch</div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">06</span> AI Call Reviews</div>
+            <h3>Jeder Call automatisch ausgewertet.</h3>
+            <p>Die KI hört in Setting- und Closing-Calls rein, bewertet Gesprächsqualität und liefert Sales-Controlling — ohne stundenlanges Mithören.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> Automatische Bewertung von Setting- &amp; Closing-Calls</li>
+              <li><i data-lucide="check"></i> Objektives Sales-Controlling statt Bauchgefühl</li>
+              <li><i data-lucide="check"></i> Konkrete Coaching-Ansätze je Setter und Closer</li>
+            </ul>
+          </div>
+
+          <!-- Feature 7 — CRM-Signale zurück an Meta -->
+          <div class="feature-block" data-feature="7">
+            <div class="feature-mockup-inline">
+              <div class="mockup">
+                <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">meta · crm-signale</span></div>
+                <div class="mockup-body">
+                  <div class="mk-flow">
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">Deal gewonnen</div><div class="fs">Close CRM</div></div><span class="fval">€6.000</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="send"></i></span><div class="ftxt"><div class="ft">Meta CAPI</div><div class="fs">Offline-Conversion</div></div><span class="fval">Signal</span></div>
+                    <div class="mk-flow-connector"></div>
+                    <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="brain"></i></span><div class="ftxt"><div class="ft">Algorithmus lernt</div><div class="fs">bessere Leads</div></div><span class="fval">CPL ▼</span></div>
+                  </div>
+                  <div class="mk-score-row"><i data-lucide="zap" style="width:16px;height:16px;color:var(--color-cyan-primary)"></i> <strong>CRM-Qualität</strong> zurückgespielt — nicht nur Klicks</div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-step"><span class="num">07</span> Bessere Algorithmen</div>
+            <h3>Spiel CRM-Signale zurück an Meta.</h3>
+            <p>Call-Outcomes, Deal-Werte und Setter-Scores gehen automatisch zurück an Meta, Google &amp; TikTok — nicht nur Klicks, sondern echte Umsätze.</p>
+            <ul class="feature-benefits">
+              <li><i data-lucide="check"></i> Niedrigere CPLs durch hochwertige Conversion-Signale</li>
+              <li><i data-lucide="check"></i> Der Algorithmus lernt, welche Leads wirklich kaufen</li>
+              <li><i data-lucide="check"></i> CRM-Qualität zurückspielen — nicht nur Ad-Conversions</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Right: Sticky mockups -->
+        <div class="features-visual">
+
+          <!-- Mockup 1: Server-Side Events -->
+          <div class="feature-mockup active" data-feature="1">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">events · server-side</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">Live Event-Stream <span class="pill">cookieless</span></div>
+                <div class="mk-events">
+                  <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">PageView</span><span class="ev-meta">/funnel/vsl</span><span class="ev-status">200</span></div>
+                  <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">Lead</span><span class="ev-meta">capi · meta</span><span class="ev-status">200</span></div>
+                  <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">Schedule</span><span class="ev-meta">calendly</span><span class="ev-status">200</span></div>
+                  <div class="mk-event"><span class="ev-dot"></span><span class="ev-name">Purchase</span><span class="ev-meta">stripe</span><span class="ev-status">200</span></div>
+                </div>
+                <div class="mk-chips">
+                  <span class="mk-chip">dt_aid</span><span class="mk-chip">fbclid</span><span class="mk-chip">gclid</span><span class="mk-chip">utm_source</span><span class="mk-chip">utm_campaign</span><span class="mk-chip">ip_hash</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 2: Marketing-KPIs -->
+          <div class="feature-mockup" data-feature="2">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">marketing · kpis</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">KPIs nach Kanal <span class="pill">tagesaktuell</span></div>
+                <div class="mk-kpis">
+                  <div class="mk-kpi"><div class="label">ROAS</div><div class="value">4,8×</div><div class="trend">▲ 12&nbsp;%</div></div>
+                  <div class="mk-kpi"><div class="label">CPL</div><div class="value">€18</div><div class="trend">−23&nbsp;%</div></div>
+                  <div class="mk-kpi"><div class="label">CPA</div><div class="value">€312</div><div class="trend">−8&nbsp;%</div></div>
+                </div>
+                <div class="mk-panel">
+                  <div class="mk-panel-title">Umsatz nach Kanal</div>
+                  <div class="mk-chart">
+                    <div class="mk-bar" style="height:54%;"></div>
+                    <div class="mk-bar alt" style="height:82%;"></div>
+                    <div class="mk-bar" style="height:64%;"></div>
+                    <div class="mk-bar alt" style="height:96%;"></div>
+                    <div class="mk-bar" style="height:72%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 3: 3-Way-Sync -->
+          <div class="feature-mockup" data-feature="3">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">crm · 3-way-sync</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">Sync-Verlauf <span class="pill">nativ</span></div>
+                <div class="mk-chat">
+                  <div class="mk-bubble in">Close CRM → Datenbank: Deal-Stage „Angebot"</div>
+                  <div class="mk-bubble out">Datenbank → ActiveCampaign: Tag „qualifiziert"</div>
+                  <div class="mk-bubble in">Calendly → Datenbank: Termin bestätigt</div>
+                </div>
+                <div class="mk-crm-card">
+                  <div class="mk-avatar">MK</div>
+                  <div class="meta"><div class="name">Markus K.</div><div class="sub">Close CRM ⇄ ActiveCampaign ⇄ Datenbank</div></div>
+                  <div class="tag-val">nativ, ohne API</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 4: Sales-Pipeline -->
+          <div class="feature-mockup" data-feature="4">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">sales · pipeline</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">Funnel „VSL Q2" <span class="pill">live</span></div>
+                <div class="mk-flow">
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="user-plus"></i></span><div class="ftxt"><div class="ft">OPT-INS</div><div class="fs">Eingetragen</div></div><span class="fval">1.240</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="users"></i></span><div class="ftxt"><div class="ft">LEADS</div><div class="fs">Erreicht</div></div><span class="fval">612</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="phone"></i></span><div class="ftxt"><div class="ft">SETTING CALL</div><div class="fs">Setter</div></div><span class="fval">318</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">QUALIFIZIERT</div><div class="fs">Bereit für Closer</div></div><span class="fval">196</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="phone-call"></i></span><div class="ftxt"><div class="ft">CLOSING CALL</div><div class="fs">Closer</div></div><span class="fval">142</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="trophy"></i></span><div class="ftxt"><div class="ft">ABSCHLUSS</div><div class="fs">Deal gewonnen</div></div><span class="fval">58</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 5: Attribution-Flow -->
+          <div class="feature-mockup" data-feature="5">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">attribution · flow</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">Customer Journey <span class="pill">multi-touch</span></div>
+                <div class="mk-flow">
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="megaphone"></i></span><div class="ftxt"><div class="ft">Meta Ad — „Skalierung Q2"</div><div class="fs">First-Touch</div></div><span class="fval">Klick</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="calendar-check"></i></span><div class="ftxt"><div class="ft">Call gebucht</div><div class="fs">Calendly</div></div><span class="fval">Lead</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">Vertrag unterschrieben</div><div class="fs">Last-Touch</div></div><span class="fval">€6.000</span></div>
+                </div>
+                <div class="mk-stat-strip">
+                  <div class="mk-stat"><div class="v">4,8×</div><div class="l">ROAS</div></div>
+                  <div class="mk-stat"><div class="v">€312</div><div class="l">CPA</div></div>
+                  <div class="mk-stat"><div class="v">12</div><div class="l">Touchpoints</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 6: AI Call Reviews -->
+          <div class="feature-mockup" data-feature="6">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">ai · call reviews</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">AI Call Reviews <span class="pill">automatisch</span></div>
+                <div class="mk-calls">
+                  <div class="mk-call"><div class="ico"><i data-lucide="phone-call"></i></div><div class="info"><div class="t">Closing Call</div><div class="s">Closer: Tom · 32 min</div></div><span class="mk-outcome win">8,4 / 10</span></div>
+                  <div class="mk-call"><div class="ico"><i data-lucide="phone"></i></div><div class="info"><div class="t">Setting Call</div><div class="s">Setter: Lena · 14 min</div></div><span class="mk-outcome show">7,1 / 10</span></div>
+                  <div class="mk-call"><div class="ico"><i data-lucide="phone"></i></div><div class="info"><div class="t">Setting Call</div><div class="s">Setter: Jonas · 11 min</div></div><span class="mk-outcome noshow">4,6 / 10</span></div>
+                </div>
+                <div class="mk-score-row"><i data-lucide="sparkles" style="width:16px;height:16px;color:var(--color-cyan-primary)"></i> KI bewertet <strong>Einwandbehandlung &amp; Abschluss</strong> automatisch</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup 7: CRM-Signale zurück an Meta -->
+          <div class="feature-mockup" data-feature="7">
+            <div class="mockup">
+              <div class="mockup-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">meta · crm-signale</span></div>
+              <div class="mockup-body">
+                <div class="mk-panel-title">CRM-Signale → Meta <span class="pill">offline</span></div>
+                <div class="mk-flow">
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#2DD4BF"><i data-lucide="badge-check"></i></span><div class="ftxt"><div class="ft">Deal gewonnen</div><div class="fs">Close CRM · €6.000</div></div><span class="fval">Win</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#3B6FE8"><i data-lucide="send"></i></span><div class="ftxt"><div class="ft">Meta CAPI</div><div class="fs">Offline-Conversion</div></div><span class="fval">Signal</span></div>
+                  <div class="mk-flow-connector"></div>
+                  <div class="mk-flow-node"><span class="step-ico" style="background:#14B8A6"><i data-lucide="brain"></i></span><div class="ftxt"><div class="ft">Algorithmus lernt</div><div class="fs">bessere Leads</div></div><span class="fval">CPL ▼</span></div>
+                </div>
+                <div class="mk-stat-strip">
+                  <div class="mk-stat"><div class="v">−23&nbsp;%</div><div class="l">CPL</div></div>
+                  <div class="mk-stat"><div class="v">4,8×</div><div class="l">ROAS</div></div>
+                  <div class="mk-stat"><div class="v">+18&nbsp;%</div><div class="l">Lead-Qualität</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Comparison ===== -->
+  <section class="section comparison-section" id="vergleich">
+    <div class="container">
+      <div class="section-label centered">Ehrlicher Vergleich</div>
+      <h2 class="reveal">VibeTrack trackt Klicks. Hyros trackt Ads.<br><span class="text-gradient">datentracking.de trackt dein Business.</span></h2>
+      <p class="comparison-sub reveal">Server-Side ist nur der Anfang. Der Unterschied liegt in dem, was nach der Conversion passiert.</p>
+
+      <div class="comparison-table-wrapper reveal">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>VibeTrack</th>
+              <th>OneTrack</th>
+              <th>Hyros</th>
+              <th class="highlight-col">datentracking.de</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Server-Side Tracking</td>
+              <td class="check">✓</td><td class="check">✓</td><td class="check">✓</td>
+              <td class="check highlight-col">✓</td>
+            </tr>
+            <tr>
+              <td>CRM-Datenanreicherung</td>
+              <td class="cross">✗</td><td class="cross">✗</td><td class="tilde">~</td>
+              <td class="check highlight-col"><strong>✓ Vollständig</strong></td>
+            </tr>
+            <tr>
+              <td>Offline Conversions</td>
+              <td class="cross">✗</td><td class="tilde">~</td><td class="tilde">~</td>
+              <td class="check highlight-col"><strong>✓ Calls, Deals, CLV</strong></td>
+            </tr>
+            <tr>
+              <td>Zurückspielung an Meta</td>
+              <td class="cross">✗</td><td class="check">✓</td><td class="check">✓</td>
+              <td class="check highlight-col"><strong>✓ inkl. CRM-Signale</strong></td>
+            </tr>
+            <tr>
+              <td>Multi-Channel Attribution</td>
+              <td class="cross">✗</td><td class="tilde">~</td><td class="check">✓</td>
+              <td class="check highlight-col"><strong>✓ Ad → Call → Sale</strong></td>
+            </tr>
+            <tr>
+              <td>Marketing-KPIs pro Funnel &amp; Kanal</td>
+              <td class="tilde">~</td><td class="tilde">~</td><td class="check">✓</td>
+              <td class="check highlight-col"><strong>✓ pro Funnel &amp; Kanal</strong></td>
+            </tr>
+            <tr>
+              <td>Sales-Pipeline KPIs</td>
+              <td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td>
+              <td class="check highlight-col"><strong>✓ Opt-In → Abschluss</strong></td>
+            </tr>
+            <tr>
+              <td>AI Call Reviews</td>
+              <td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td>
+              <td class="check highlight-col"><strong>✓ Sales-Controlling</strong></td>
+            </tr>
+            <tr>
+              <td>Datenhoheit (eigene DB)</td>
+              <td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td>
+              <td class="check highlight-col"><strong>✓ Supabase</strong></td>
+            </tr>
+            <tr>
+              <td>Setter/Closer-Performance</td>
+              <td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td>
+              <td class="check highlight-col"><strong>✓</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Audience ===== -->
+  <section class="section audience-section">
+    <div class="container">
+      <div class="audience-head reveal">
+        <div class="section-label centered">Zielgruppe</div>
+        <h2>Gebaut für alle, die Daten ernst nehmen.</h2>
+      </div>
+
+      <div class="audience-grid stagger-children">
+        <div class="card audience-card">
+          <div class="icon-box"><i data-lucide="users"></i></div>
+          <h3>High-Ticket Sales</h3>
+          <p>Leads über Funnels, Calls gebucht, geclosed per Vertriebsteam. Du willst wissen, welche Ad welchen Deal gebracht hat — und was dein Setter wirklich wert ist.</p>
+          <div class="audience-tags"><span class="tag">Show-Rate</span><span class="tag">Close-Rate</span><span class="tag">CLV</span></div>
+        </div>
+        <div class="card audience-card">
+          <div class="icon-box" style="color:var(--color-blue-light)"><i data-lucide="trending-up"></i></div>
+          <h3>Agenturen &amp; Media Buyer</h3>
+          <p>Du schaltest Ads für Kunden und willst echte Zahlen liefern — nicht den verfälschten Browser-Wert. Datenhoheit für dich und deine Kunden.</p>
+          <div class="audience-tags"><span class="tag">ROAS</span><span class="tag">CPL</span><span class="tag">Multi-Client</span></div>
+        </div>
+        <div class="card audience-card">
+          <div class="icon-box" style="color:var(--color-amber-light);background:var(--color-amber-dim)"><i data-lucide="zap"></i></div>
+          <h3>Scaling Business</h3>
+          <p>Online-Angebot, Sales-Pipeline, mehrere Touchpoints. Du willst ein zentrales System — kein Flickenteppich aus sechs verschiedenen Tools.</p>
+          <div class="audience-tags"><span class="tag">Funnel-KPIs</span><span class="tag">Setter/Closer</span><span class="tag">Stripe</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <h2 class="reveal">Häufige Fragen</h2>
+
+      <div class="faq-grid stagger-children">
+        <div class="faq-item">
+          <button class="faq-question">Was ist der Unterschied zu Hyros? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Hyros endet bei der Ad-Conversion. datentracking.de startet dort erst. Wir tracken, was danach passiert — welcher Lead den Call gezeigt hat, ob er gekauft hat, welchen Wert er über Zeit hat. Und das alles in deiner eigenen Datenbank, nicht auf fremden Servern.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Was ist der Unterschied zu OneTrack oder VibeTrack? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Beide sind reine Ad-Tracking-Tools. Sie sehen nicht, was im CRM oder Calendly passiert. datentracking.de verbindet alle Datenpunkte — von der Ad bis zum Kundenprojekt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Brauche ich einen Entwickler für den Setup? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Nein. Der Tracking-Script ist ein Copy-Paste. Die CRM-Verbindungen laufen über vorgefertigte Webhooks in n8n (No-Code). Auf Wunsch übernehmen wir das Onboarding komplett für dich.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Wo liegen meine Daten? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>In deiner eigenen Supabase-Instanz — auf EU-Servern, vollständig DSGVO-konform. Wir haben keinen Zugriff auf deine Rohdaten. Kein Vendor-Lock-in: du kannst jederzeit exportieren.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Welche Formular- und Funnel-Tools werden unterstützt? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Alle. ActiveCampaign, Tally, Framer, OnePage, ClickFunnels — und jedes andere Tool, das Webhooks unterstützt. Wenn es einen Webhook hat, können wir es integrieren.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Was sind Offline Conversions? <i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Sales-Ereignisse, die nicht im Browser passieren — ein Closer, der einen Deal signiert, ein Setter, der einen Termin bestätigt, ein Kunde, der per Rechnung zahlt. Diese Events spielen wir automatisch an Meta zurück, damit der Algorithmus echte Kaufsignale bekommt.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Final CTA ===== -->
+  <section class="final-cta" id="demo">
+    <div class="container">
+      <div class="final-cta-inner">
+        <h2 class="reveal">Hör auf zu raten.<br>Fang an zu <span class="text-gradient-amber">wissen</span>.</h2>
+        <p class="reveal">Kostenlose Demo — wir zeigen dir live, wie vollständiges Business-Tracking für dein Unternehmen aussieht. 30 Minuten. Kein Pitch. Echte Zahlen.</p>
+        <a href="mailto:demo@datentracking.de?subject=Demo%20buchen" class="btn btn-primary btn-large reveal">
+          Demo buchen — kostenlos
+          <i data-lucide="arrow-right" style="width:20px;height:20px;"></i>
+        </a>
+        <div class="trust-bar centered reveal">
+          <span><i data-lucide="check"></i> Keine Kreditkarte nötig</span>
+          <span><i data-lucide="check"></i> Setup-Unterstützung inklusive</span>
+          <span><i data-lucide="check"></i> DSGVO-konform</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="9" fill="#0E1626"/>
+              <path d="M12 28V12L20 20L28 12V28" stroke="url(#footer-logo-gradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="20" cy="20" r="3" fill="#2DD4BF"/>
+              <defs>
+                <linearGradient id="footer-logo-gradient" x1="12" y1="12" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#3B6FE8"/>
+                  <stop offset="1" stop-color="#2DD4BF"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            datentracking.de
+          </a>
+          <p class="footer-tagline">Business-Tracking für Agenturen &amp; Dienstleister.<br>Made in Germany.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Produkt</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#vergleich">Vergleich</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#demo">Demo buchen</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Ressourcen</h4>
+          <ul>
+            <li><a href="#">Dokumentation</a></li>
+            <li><a href="#">Integrationen</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Rechtliches</h4>
+          <ul>
+            <li><a href="#">Datenschutz</a></li>
+            <li><a href="#">Impressum</a></li>
+            <li><a href="#">AGB</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 datentracking.de — Growth Partners GmbH</p>
+        <p>Made with precision in Germany</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/features.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
